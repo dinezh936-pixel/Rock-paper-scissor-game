@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+}
+body {
+  width: 100%;
+  background-color: #e3c567;
+}
+
+h1 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #d1462f;
+  text-align: center;
+  line-height: 3rem;
+  font-weight: bolder;
+  text-transform: capitalize;
+  
+  border: solid black 4px;
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 5rem;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 3rem;
+  margin-top: 2rem;
+}
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.choice {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+
+  width: 215px;
+  height: 215px;
+  background-color: black;
+  border-radius: 50%;
+  display: flex;
+}
+
+.choice:hover {
+  cursor: pointer;
+}
+#user-score,
+#bot-score {
+  font-size: 4rem;
+}
+
+.msg-container {
+  display: flex;
+  justify-content: center;
+}
+#msg {
+  background-color: white;
+  text-align: center;
+  display: inline;
+  font-size: 2rem;
+  border-radius: 2rem;
+  padding: 1rem;
+}
+.moves {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2rem;
+
+  margin-bottom: 2rem;
+}
+#usermove,
+#computermove {
+  display: inline;
+  border-radius: 2rem;
+  padding: 1rem;
+  margin: 1rem;
+  color: black;
+  background-color: white;
+}
+.newgamesection{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 680px;
+  margin-top: 1rem;
+  
+}
+.newgamebtn{
+  height: 7rem;
+  width: 14rem;
+  border-radius: 1rem;
+  font-size: 2rem;
+  
+}
+.hide{
+  display: none;
+}
